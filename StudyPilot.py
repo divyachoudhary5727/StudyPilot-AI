@@ -6,7 +6,7 @@ import streamlit as st
 from openai import OpenAI
 from pypdf import PdfReader
 
-# Use the model ID that worked for you when you tested your key
+# Use the model which is available
 MODEL = "nvidia/nemotron-3.5-super-vl-120b-a12b"
 MAX_CHARS = 15000
 
@@ -14,7 +14,7 @@ st.set_page_config(page_title="StudyPilot AI", page_icon="📚", layout="wide")
 st.title("📚 StudyPilot AI")
 st.caption("Turn your notes into a summary, flashcards and a quiz.")
 
-# ---------- API key (from Streamlit secrets, never hardcoded) ----------
+# ---------- API key ----------
 try:
     api_key = st.secrets["NVIDIA_API_KEY"]
 except Exception:
